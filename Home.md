@@ -1,6 +1,6 @@
 Welcome to the Clinical Trial Representation wiki! 
 
-# This is a supplement of the paper "Quantifying Representativeness in Randomized Clinical Trials using Machine Learning Fairness Metrics".
+## This is a supplement of the paper "Quantifying Representativeness in Randomized Clinical Trials using Machine Learning Fairness Metrics".
 #### Note: This supplement is done by students and staff of The Rensselaer Institute for Data Exploration and Applications at Rensselaer Polytechnic Institute.
 
 ## Objective
